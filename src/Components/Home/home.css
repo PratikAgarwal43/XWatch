@@ -1,0 +1,87 @@
+.Home_div{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 85vh;
+    margin: auto;
+
+
+}
+.main_home_div{
+    color: black;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.h1{
+ font-size: 130px;
+ margin-bottom: 20px;
+}
+
+.h2{
+    font-size: 100px;
+}
+
+.btn_div{
+    margin-top: 60px;
+}
+
+.btn_buy_now{
+    padding: 22px;
+    border-radius: 12px;
+    width: 300px;
+    color: white;
+    background-color: red;
+    border: none;
+    font-size: 40px;
+    font-weight: 100;
+    animation: float 1.5s linear infinite;
+    transition: transform 0.3s ;
+}
+
+@keyframes float {
+    0%{
+        transform: translateY(0px);
+
+    }
+
+    25%{
+        transform: translateY(-5px);
+    }
+
+    50%{
+        transform: translateY(0px);
+    }
+
+    75%{
+        transform: translateY(5px);
+    }
+
+    100%{
+        transform: translateY(0px);
+    }
+}
+
+
+.exceptionally{
+    color: red;
+}
+.btn_buy_now:hover{
+    background-color: transparent;
+    color: black;
+    border: 1px solid black;
+    cursor: crosshair;
+}
+
+
+
+
+
+
+
+
+
+
+
+
